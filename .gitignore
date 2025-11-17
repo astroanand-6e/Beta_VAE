@@ -125,8 +125,8 @@ dmypy.json
 # Project specific
 data/
 
-*.pt
-*.pth
+# *.pt     # Commented - we want to upload trained models
+# *.pth    # Commented - we want to upload trained models
 *.ckpt
 *.h5
 
