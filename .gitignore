@@ -124,8 +124,7 @@ dmypy.json
 
 # Project specific
 data/
-artifacts/vae_mnist_ld20.pt
-artifacts/vae_mnist_ld20_config.json
+
 *.pt
 *.pth
 *.ckpt
